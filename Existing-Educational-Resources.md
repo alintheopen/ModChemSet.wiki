@@ -15,7 +15,7 @@ A number of chemistry experiments for primary schools with background informatio
 * [RACI School Affiliate Program](https://www.raci.org.au/membership/type/school-affiliate)  
 A paid membership program in which the school, teachers and students receive educational resources and information.
 
-**_Australian Science Teachers Association_**
+**_Australian Science Teachers Association (ASTA)_**
 
 * [ScienceWeb](http://scienceweb.asta.edu.au/):  
 Contains links to other web-based resources and lesson plan outlines based on syllabus topics with some suggested classroom practical ideas.  
@@ -38,3 +38,25 @@ Kits that follow a similar concept to those designed for this project.  These ki
 **_Royal Society of Chemistry (RSC)_**
 * [Learn Chemistry website](http://www.rsc.org/learn-chemistry/)  
 A site with information, curriculum guides and practical resources aimed at both primary and secondary education.  However, these are again not tailored to suit the Australian syllabus, though many of the ideas are still relevant. 
+
+## **University developed primary school resources**
+
+**_University of Sydney_**
+
+* [Primary School Museum Education Program](http://sydney.edu.au/museums/education/primary.shtml)  
+Guided visits to the University museum collections with interactive presentations and pre and post visit activity worksheets.
+
+_**University of New South Wales**_
+
+* [Junior Scientia: program for gifted and talented students](https://education.arts.unsw.edu.au/about-us/gerric/for-gifted-students/junior-scientia-3-4/)  
+A mix of science and arts programs targeting gifted primary students.  
+
+**_University of Queensland_**
+
+* [School Science Lessons](https://www.uq.edu.au/_School_Science_Lessons/)  
+A list of questions and classroom practical activities for Australian primary school students separated by grade and topic.
+
+**_Nottingham University_**
+
+* [Visits to local primary schools](https://www.nottingham.ac.uk/chemistry/informationforschools/activitiesforprimaryschools.aspx) (Not Australian)  
+Nottingham University in the UK provides educational talks, presentations and hands on demonstrations by university “Public Awareness Scientists”.  
